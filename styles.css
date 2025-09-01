@@ -1,0 +1,34 @@
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: "Open Sans", sans-serif;
+    color: #020202;
+    border: 2px solid #020202;
+    padding: 20px 40px 80px 30px;
+    background-image: url("./img/faded-office.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    height: 390px;
+}
+
+.hero {
+    width: 250px;
+    
+}
+
+h1 {
+    font-weight: 800;
+}
+
+#underline {
+    border-bottom: 3px solid #0ea5e9;
+}
+
+.gonb {
+    width: 150px;
+    padding: 15px 10px;
+    color: white;
+    background-color: #0ea5e9;
+    border: 0;
+}
